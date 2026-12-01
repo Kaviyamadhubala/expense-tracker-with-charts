@@ -1,0 +1,74 @@
+
+.expense-form-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  max-width: 500px;
+}
+
+.expense-form-container h2 {
+  color: #29234a;
+  margin-bottom: 22px;
+  font-size: 23px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #7048e8;
+  box-shadow: 0 0 0 3px rgba(112, 72, 232, 0.1);
+}
+
+.add-expense-btn {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #7048e8, #9671f5);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-expense-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(112, 72, 232, 0.25);
+}
+
+.add-expense-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.amount-help {
+  display: block;
+  margin-top: 7px;
+  color: #777487;
+  font-size: 12px;
+  line-height: 1.5;
+}

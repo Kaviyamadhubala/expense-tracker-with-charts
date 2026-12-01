@@ -1,0 +1,55 @@
+
+.charts-container {
+  margin-top: 30px;
+  width: 100%;
+}
+
+.charts-container h2 {
+  color: #29234a;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.chart-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  min-width: 0;
+}
+
+.chart-card h3 {
+  color: #49358b;
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+.chart-area {
+  position: relative;
+  height: 300px;
+  width: 100%;
+}
+
+.line-chart-card {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .line-chart-card {
+    grid-column: auto;
+  }
+
+  .chart-area {
+    height: 260px;
+  }
+}

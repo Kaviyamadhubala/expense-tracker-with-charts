@@ -1,0 +1,107 @@
+
+.expense-list-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  margin-top: 25px;
+}
+
+.expense-list-container h2 {
+  color: #29234a;
+  margin-bottom: 20px;
+  font-size: 23px;
+}
+
+.expense-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.expense-table th {
+  background: #f3efff;
+  color: #49358b;
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.expense-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eeeeee;
+  color: #444;
+  font-size: 14px;
+}
+
+.expense-table input,
+.expense-table select {
+  width: 100%;
+  min-width: 90px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.category-badge {
+  background: #eee8ff;
+  color: #7048e8;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.expense-amount {
+  font-weight: bold;
+  color: #dc3545 !important;
+}
+
+.expense-table button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.edit-btn,
+.save-btn {
+  background: #7048e8;
+  color: white;
+}
+
+.delete-btn {
+  background: #ffe5e5;
+  color: #d93025;
+}
+
+.cancel-btn {
+  background: #eeeeee;
+  color: #444;
+}
+
+.expense-table button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.empty-expenses {
+  color: #777;
+  padding: 25px 0;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .expense-list-container {
+    padding: 15px;
+  }
+}

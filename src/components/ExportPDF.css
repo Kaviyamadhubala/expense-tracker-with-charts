@@ -1,0 +1,27 @@
+
+.export-pdf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #7044d5, #9561e9);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.export-pdf-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #5630b3, #7845d0);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(100, 65, 190, 0.2);
+}
+
+.export-pdf-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
