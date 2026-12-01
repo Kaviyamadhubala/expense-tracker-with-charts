@@ -1,16 +1,150 @@
-# React + Vite
+# Expense Tracker with Charts
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive and user-friendly web application built using React.js and Firebase to manage daily expenses, monitor monthly budgets, visualize spending patterns, and generate PDF reports.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Google Authentication:** Secure login and logout using Firebase Authentication.
+- **Expense Management:** Add, edit, and delete daily expenses.
+- **Expense Categories:** Organize expenses into Food, Travel, Shopping, Education, Healthcare, Entertainment, Bills, and Others.
+- **Dashboard:** View total expenses, monthly expenses, and total transactions.
+- **Interactive Charts:** Visualize spending using bar charts, pie charts, and line charts.
+- **Budget Management:** Set monthly budgets and monitor spending.
+- **Budget Alerts:** Track remaining budget and percentage spent.
+- **Multi-Currency Support:** View expenses in INR, USD, EUR, and GBP.
+- **PDF Export:** Download expense reports as PDF files.
+- **Cloud Database:** Store and retrieve user expenses securely using Firebase Firestore.
+- **Responsive Design:** Access the application on desktop and mobile devices.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
 
-## Expanding the Oxlint configuration
+### Backend and Database
+- Firebase Authentication
+- Firebase Firestore
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Libraries
+- Chart.js
+- react-chartjs-2
+- jsPDF
+- jspdf-autotable
+
+### Development Tools
+- Visual Studio Code
+- Git
+- GitHub
+- Vite
+- npm
+
+## 📂 Project Structure
+
+```text
+expense-tracker-with-charts/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── firebase/
+│   │   ├── pages/
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── index.css
+│   │
+│   ├── public/
+│   ├── package.json
+│   └── .env
+│
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Kaviyamadhubala/expense-tracker-with-charts.git
+```
+
+### 2. Navigate to the Frontend Folder
+
+```bash
+cd expense-tracker-with-charts/frontend
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Firebase
+
+Create a Firebase project in the Firebase Console.
+
+Enable:
+- Google Authentication
+- Cloud Firestore
+
+Create a `.env` file inside the `frontend` folder and add your Firebase configuration:
+
+```env
+VITE_FIREBASE_API_KEY=your_api_key
+VITE_FIREBASE_AUTH_DOMAIN=your_auth_domain
+VITE_FIREBASE_PROJECT_ID=your_project_id
+VITE_FIREBASE_STORAGE_BUCKET=your_storage_bucket
+VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+VITE_FIREBASE_APP_ID=your_app_id
+```
+
+Replace these placeholder values with your own Firebase configuration.
+
+**Note:** Never upload your actual `.env` file or private credentials to GitHub.
+
+### 5. Run the Application
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## 📊 Application Modules
+
+1. User Authentication
+2. Expense Management
+3. Dashboard and Summary
+4. Expense Visualization
+5. Monthly Budget Management
+6. Multi-Currency Conversion
+7. PDF Report Generation
+
+## 🔐 Security
+
+- Firebase Authentication protects user accounts.
+- Firestore security rules restrict users to their own expense and budget data.
+- Firebase configuration is maintained in environment variables.
+
+## 🎯 Project Objective
+
+The main objective of this project is to develop a simple and efficient expense management application that helps users record daily expenses, analyze spending habits, manage monthly budgets, and maintain better financial awareness.
+
+## 👩‍💻 Developer
+
+**M. Kaviyamadhubala**
+
+GitHub: [Kaviyamadhubala](https://github.com/Kaviyamadhubala)
+
+## 📄 License
+
+This project is created for educational and learning purposes.
